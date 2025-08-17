@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DopamineX | Ultimate Minecraft Enhancement Suite</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #2a0845 0%, #6441A5 100%);
+        }
+        .glow {
+            box-shadow: 0 0 20px rgba(74, 20, 140, 0.7);
+        }
+        .glow-hover:hover {
+            box-shadow: 0 0 30px rgba(74, 20, 140, 0.9);
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+        .download-btn {
+            transition: all 0.3s ease;
+            background: linear-gradient(135deg, #2a0845 0%, #6441A5 100%);
+        }
+        .download-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 30px rgba(110, 0, 255, 0.7);
+        }
+        .pulse {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+            100% {
+                transform: scale(1);
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-100 font-sans">
+    <!-- Header -->
+    <header class="gradient-bg sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-2">
+                    <i class="fas fa-bolt text-2xl text-purple-400"></i>
+                    <h1 class="text-2xl font-bold">Dopamine<span class="text-purple-400">X</span></h1>
+                </div>
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#features" class="hover:text-yellow-300 transition">Features</a>
+                    <a href="#how-it-works" class="hover:text-yellow-300 transition">How It Works</a>
+                    <a href="#download" class="hover:text-yellow-300 transition">Download</a>
+                </nav>
+                <button class="md:hidden text-xl">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden">
+        <div class="absolute inset-0 bg-black opacity-60"></div>
+        <div class="absolute inset-0 bg-[url('https://static.planetminecraft.com/files/resource_media/screenshot/1708/2017-02-19_10313310866776_lrg.png')] bg-cover bg-center"></div>
+        <div class="container mx-auto px-6 py-32 relative z-10">
+            <div class="max-w-3xl">
+                <h1 class="text-5xl md:text-6xl font-bold mb-6 leading-tight">
+                    <span class="text-transparent bg-clip-text gradient-bg">Dominate Minecraft</span><br>
+                    Like Never Before
+                </h1>
+                <p class="text-xl mb-8 text-gray-300">
+                    DopamineX is the ultimate Minecraft enhancement suite designed to elevate your gameplay experience beyond imagination. Unleash your true potential today.
+                </p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#download" class="download-btn text-white font-bold py-4 px-8 rounded-full text-lg pulse">
+                        <i class="fas fa-download mr-2"></i> Download Now
+                    </a>
+                    <a href="#features" class="bg-gray-800 hover:bg-gray-700 text-white font-bold py-4 px-8 rounded-full text-lg transition">
+                        <i class="fas fa-star mr-2"></i> Explore Features
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="bg-gray-800 py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <div class="p-6 rounded-xl bg-gray-700 glow-hover transition">
+                    <div class="text-4xl font-bold text-purple-400 mb-2">100,000+</div>
+                    <div class="text-gray-300">Active Users</div>
+                </div>
+                <div class="p-6 rounded-xl bg-gray-700 glow-hover transition">
+                    <div class="text-4xl font-bold text-purple-400 mb-2">24/7</div>
+                    <div class="text-gray-300">Uptime</div>
+                </div>
+                <div class="p-6 rounded-xl bg-gray-700 glow-hover transition">
+                    <div class="text-4xl font-bold text-purple-400 mb-2">99.6%</div>
+                    <div class="text-gray-300">Undetected</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Unleash Your <span class="text-transparent bg-clip-text gradient-bg">Power</span></h2>
+                <p class="text-xl text-gray-400 max-w-2xl mx-auto">DopamineX provides everything you need to dominate the Minecraft universe with style and efficiency.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="feature-card bg-gray-800 p-8 rounded-xl transition duration-300">
+                    <div class="text-purple-400 text-3xl mb-4">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">ESP Vision</h3>
+                    <p class="text-gray-400">
+                        See players, mobs, and items through walls with our advanced ESP system. Never lose track of your enemies or valuable resources again.
+                    </p>
+                </div>
+                
+                <!-- Feature 2 -->
+                <div class="feature-card bg-gray-800 p-8 rounded-xl transition duration-300">
+                    <div class="text-yellow-300 text-3xl mb-4">
+                        <i class="fas fa-running"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">Speed & Flight</h3>
+                    <p class="text-gray-400">
+                        Break the game's limitations with enhanced movement capabilities. Move faster than ever and take to the skies with our flawless flight system.
+                    </p>
+                </div>
+                
+                <!-- Feature 3 -->
+                <div class="feature-card bg-gray-800 p-8 rounded-xl transition duration-300">
+                    <div class="text-yellow-300 text-3xl mb-4">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">Auto Miner</h3>
+                    <p class="text-gray-400">
+                        Our intelligent mining system automatically collects resources while you focus on strategy. Get diamonds and other valuables effortlessly.
+                    </p>
+                </div>
+                
+                <!-- Feature 4 -->
+                <div class="feature-card bg-gray-800 p-8 rounded-xl transition duration-300">
+                    <div class="text-yellow-300 text-3xl mb-4">
+                        <i class="fas fa-crosshairs"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">Aim Assist</h3>
+                    <p class="text-gray-400">
+                        Perfect your combat with our advanced aim system. Land every hit with precision while maintaining natural-looking movements.
+                    </p>
+                </div>
+                
+                <!-- Feature 5 -->
+                <div class="feature-card bg-gray-800 p-8 rounded-xl transition duration-300">
+                    <div class="text-yellow-300 text-3xl mb-4">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">Anti-Cheat Bypass</h3>
+                    <p class="text-gray-400">
+                        Our sophisticated algorithms ensure you stay under the radar. Play with confidence on any server.
+                    </p>
+                </div>
+                
+                <!-- Feature 6 -->
+                <div class="feature-card bg-gray-800 p-8 rounded-xl transition duration-300">
+                    <div class="text-yellow-300 text-3xl mb-4">
+                        <i class="fas fa-cog"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">Custom UI</h3>
+                    <p class="text-gray-400">
+                        Fully customizable interface with intuitive controls. Personalize your experience to match your playstyle.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="py-20 bg-gray-800">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">How <span class="text-transparent bg-clip-text gradient-bg">DopamineX</span> Works</h2>
+                <p class="text-xl text-gray-400 max-w-2xl mx-auto">Getting started with the ultimate Minecraft enhancement is easier than you think.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center p-6">
+                    <div class="bg-gray-700 w-16 h-16 mx-auto rounded-full flex items-center justify-center text-2xl text-yellow-300 mb-4">
+                        1
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Download</h3>
+                    <p class="text-gray-400">
+                        Get the lightweight DopamineX installer with a single click.
+                    </p>
+                </div>
+                
+                <div class="text-center p-6">
+                    <div class="bg-gray-700 w-16 h-16 mx-auto rounded-full flex items-center justify-center text-2xl text-yellow-300 mb-4">
+                        2
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Install</h3>
+                    <p class="text-gray-400">
+                        Run the simple installer and let it handle everything automatically.
+                    </p>
+                </div>
+                
+                <div class="text-center p-6">
+                    <div class="bg-gray-700 w-16 h-16 mx-auto rounded-full flex items-center justify-center text-2xl text-yellow-300 mb-4">
+                        3
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Dominate</h3>
+                    <p class="text-gray-400">
+                        Launch Minecraft and experience gameplay like never before.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Section -->
+    <section id="download" class="py-20 gradient-bg">
+        <div class="container mx-auto px-6">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-4xl font-bold mb-6">Ready to Transform Your <span class="text-purple-400">Minecraft Experience?</span></h2>
+                <p class="text-xl mb-8 text-gray-100">
+                    Join thousands of players who have already unlocked their full potential with DopamineX. Download now and start your journey to Minecraft mastery.
+                </p>
+                <div class="bg-white bg-opacity-10 backdrop-blur-md p-8 rounded-xl glow">
+                    <div class="flex justify-center mb-6">
+                        <i class="fas fa-crown text-5xl text-yellow-300"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">DopamineX v3.2.1</h3>
+                    <p class="text-gray-300 mb-6">
+                        Latest version • Compatible with Minecraft 1.8 - 1.21.5 • 100% Undetected
+                    </p>
+                    <a href="https://basesfile.com/enFoc3BiZG9fMzgyMTY4" class="download-btn text-white font-bold py-4 px-12 rounded-full text-xl inline-block">
+                        <i class="fas fa-download mr-2"></i> Download Now (4.2MB)
+                    </a>
+                    <p class="text-sm text-gray-300 mt-4">
+                        Windows 7/8/10/11 • Instant download • No paid • No Ads/Virus software
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Frequently Asked <span class="text-transparent bg-clip-text gradient-bg">Questions</span></h2>
+            </div>
+            
+            <div class="max-w-3xl mx-auto">
+                <div class="mb-6 border-b border-gray-700 pb-6">
+                    <h3 class="text-xl font-bold mb-2 text-purple-400">Is DopamineX detectable?</h3>
+                    <p class="text-gray-400">
+                        Our advanced obfuscation techniques and regular updates ensure DopamineX remains undetected. We monitor all major anti-cheat systems and update our bypasses before they can detect our software.
+                    </p>
+                </div>
+                
+                <div class="mb-6 border-b border-gray-700 pb-6">
+                    <h3 class="text-xl font-bold mb-2 text-yellow-300">What Minecraft versions are supported?</h3>
+                    <p class="text-gray-400">
+                        DopamineX currently supports Minecraft versions from 1.8 up to the latest 1.21.5 release. We update our software within 24 hours of any new Minecraft release.
+                    </p>
+                </div>
+                
+                <div class="mb-6 border-b border-gray-700 pb-6">
+                    <h3 class="text-xl font-bold mb-2 text-yellow-300">Is there a risk of getting banned?</h3>
+                    <p class="text-gray-400">
+                        While we cannot guarantee 100% safety on all servers, our software is designed to mimic human behavior perfectly. When used with discretion, the risk is minimal.
+                    </p>
+                </div>
+                
+                <div class="mb-6 pb-6">
+                    <h3 class="text-xl font-bold mb-2 text-yellow-300">How do I get support if I need help?</h3>
+                    <p class="text-gray-400">
+                        Our dedicated support team is available 24/7 through Telegram and email. Contact us at <span class="text-yellow-300">@DopamineXSupport</span> on Telegram or <span class="text-yellow-300">dopaminex@soft.com</span> for any assistance.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 py-12">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="flex items-center space-x-2 mb-6 md:mb-0">
+                    <i class="fas fa-bolt text-2xl text-purple-400"></i>
+                    <h2 class="text-2xl font-bold">Dopamine<span class="text-purple-400">X</span></h2>
+                </div>
+                
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-yellow-300 transition">
+                        <i class="fab fa-telegram text-2xl"></i>
+                    </a>
+                    <a href="mailto:dopaminex@soft.com" class="text-gray-400 hover:text-yellow-300 transition">
+                        <i class="fas fa-envelope text-2xl"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-500 text-sm">
+                <p>© 2025 DopamineX. All rights reserved. Not affiliated with Mojang or Microsoft.</p>
+                <p class="mt-2">By downloading, you agree to our Terms of Service and Privacy Policy.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Add animation to download button when it comes into view
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-bounce');
+                    setTimeout(() => {
+                        entry.target.classList.remove('animate-bounce');
+                    }, 2000);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        const downloadBtn = document.querySelector('#download .download-btn');
+        if (downloadBtn) {
+            observer.observe(downloadBtn);
+        }
+
+        // Mobile menu toggle would go here
+    </script>
+</body>
+</html>
